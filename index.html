@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>6周具身学习计划卡片版</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Embodied AI Study Sprint</p>
+        <h1>6周学习计划卡片版</h1>
+        <p class="hero-text">
+          面向有 C / C++ 基础、想快速补起 Python、NumPy、PyTorch、RL 和具身代码阅读能力的直博生学习包。
+        </p>
+        <div class="hero-tags">
+          <span>Python</span>
+          <span>NumPy</span>
+          <span>PyTorch</span>
+          <span>RL</span>
+          <span>Embodied AI</span>
+        </div>
+      </div>
+      <div class="hero-panel">
+        <h2>6周后你要做到</h2>
+        <ul>
+          <li>自己写小型实验脚本</li>
+          <li>看懂并修改入门 RL 代码</li>
+          <li>把具身项目拆成数据、模型、训练、评估</li>
+        </ul>
+      </div>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Weekly Cards</p>
+          <h2>每周主线</h2>
+        </div>
+        <div class="card-grid">
+          <a class="plan-card" href="./weeks/week01_python_basics/README.md">
+            <span class="week-chip">Week 1</span>
+            <h3>Python 语法补齐</h3>
+            <p>从会看一点，到能独立写出第一个日志统计脚本。</p>
+            <strong>交付物：`log_stats.py`</strong>
+          </a>
+          <a class="plan-card" href="./weeks/week02_python_engineering/README.md">
+            <span class="week-chip">Week 2</span>
+            <h3>Python 工程习惯</h3>
+            <p>学会模块拆分、命令行参数和错误处理。</p>
+            <strong>交付物：CLI 日志分析器</strong>
+          </a>
+          <a class="plan-card" href="./weeks/week03_numpy_pandas/README.md">
+            <span class="week-chip">Week 3</span>
+            <h3>NumPy / pandas 地基</h3>
+            <p>建立 shape、axis、broadcasting 的直觉。</p>
+            <strong>交付物：`data_playground.py`</strong>
+          </a>
+          <a class="plan-card" href="./weeks/week04_pytorch_pipeline/README.md">
+            <span class="week-chip">Week 4</span>
+            <h3>PyTorch 训练闭环</h3>
+            <p>从张量到训练循环，跑通一个完整实验脚本。</p>
+            <strong>交付物：`train.py`</strong>
+          </a>
+          <a class="plan-card" href="./weeks/week05_rl_intro/README.md">
+            <span class="week-chip">Week 5</span>
+            <h3>RL 主循环</h3>
+            <p>通过 FrozenLake 读懂 collect、update、eval、log。</p>
+            <strong>交付物：`q_learning_frozenlake.py`</strong>
+          </a>
+          <a class="plan-card" href="./weeks/week06_embodied_bc/README.md">
+            <span class="week-chip">Week 6</span>
+            <h3>最小具身行为克隆</h3>
+            <p>亲手做一个 data-model-train-eval 的最小项目。</p>
+            <strong>交付物：行为克隆脚手架</strong>
+          </a>
+        </div>
+      </section>
+
+      <section class="section milestones">
+        <div class="section-heading">
+          <p class="eyebrow">Milestones</p>
+          <h2>阶段验收</h2>
+        </div>
+        <div class="milestone-row">
+          <article class="milestone-card">
+            <h3>第2周结束</h3>
+            <p>能从空文件写出 200 行左右的 Python 小工具。</p>
+          </article>
+          <article class="milestone-card">
+            <h3>第4周结束</h3>
+            <p>能独立搭出标准的 PyTorch 训练脚本。</p>
+          </article>
+          <article class="milestone-card">
+            <h3>第6周结束</h3>
+            <p>能读改入门级具身 / 模仿学习代码。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section resources">
+        <div class="section-heading">
+          <p class="eyebrow">Official Resources</p>
+          <h2>资源入口</h2>
+        </div>
+        <div class="resource-grid">
+          <article class="resource-card">
+            <h3>Python</h3>
+            <a href="https://docs.python.org/3/tutorial/index.html?lang=en">The Python Tutorial</a>
+          </article>
+          <article class="resource-card">
+            <h3>NumPy</h3>
+            <a href="https://numpy.org/doc/stable/user/absolute_beginners.html">Absolute Beginners Guide</a>
+          </article>
+          <article class="resource-card">
+            <h3>pandas</h3>
+            <a href="https://pandas.pydata.org/pandas-docs/stable/user_guide/10min.html">10 Minutes to pandas</a>
+          </article>
+          <article class="resource-card">
+            <h3>PyTorch</h3>
+            <a href="https://docs.pytorch.org/tutorials/beginner/basics/intro.html">Learn the Basics</a>
+          </article>
+          <article class="resource-card">
+            <h3>Gymnasium</h3>
+            <a href="https://gymnasium.farama.org/tutorials/training_agents/frozenlake_q_learning/">FrozenLake Q-learning</a>
+          </article>
+          <article class="resource-card">
+            <h3>LeRobot</h3>
+            <a href="https://huggingface.co/docs/lerobot/main/index">LeRobot Docs</a>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
+

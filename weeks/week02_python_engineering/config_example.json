@@ -1,0 +1,9 @@
+{
+  "input": "data/sample_experiment_log.csv",
+  "columns": [
+    "reward",
+    "episode_length",
+    "success"
+  ]
+}
+
